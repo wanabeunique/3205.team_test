@@ -1,0 +1,67 @@
+// Colors
+$c-bg: #f1f5f9;
+$c-white: #fff;
+$c-header-bg: #1e293b;
+$c-text: #1e293b;
+$c-text-muted: #64748b;
+$c-text-light: #94a3b8;
+$c-text-mono: #334155;
+
+$c-border: #e2e8f0;
+$c-border-input: #cbd5e1;
+$c-border-row: #f1f5f9;
+
+$c-primary: #3b82f6;
+$c-primary-hover: #2563eb;
+$c-primary-light: #eff6ff;
+$c-primary-ring: rgba(59, 130, 246, 0.15);
+
+$c-danger: #dc2626;
+$c-danger-hover: #b91c1c;
+$c-danger-bg: #fef2f2;
+$c-danger-border: #fecaca;
+
+$c-success-text: #15803d;
+$c-success-bg: #dcfce7;
+$c-warning-text: #a16207;
+$c-warning-bg: #fef9c3;
+
+// Status badge colors
+$c-status-pending-bg: #e2e8f0;
+$c-status-pending-text: #475569;
+$c-status-in-progress-bg: #dbeafe;
+$c-status-in-progress-text: #1d4ed8;
+$c-status-success-bg: #dcfce7;
+$c-status-success-text: #15803d;
+$c-status-error-bg: #fef2f2;
+$c-status-error-text: #dc2626;
+$c-status-cancelled-bg: #fef9c3;
+$c-status-cancelled-text: #a16207;
+
+// Spacing
+$sp-xs: 4px;
+$sp-sm: 8px;
+$sp-md: 12px;
+$sp-lg: 16px;
+$sp-xl: 20px;
+$sp-xxl: 24px;
+
+// Border radius
+$radius-sm: 4px;
+$radius-md: 6px;
+$radius-lg: 8px;
+
+// Progress
+$c-progress-bg: #e2e8f0;
+$c-progress-fill: #3b82f6;
+
+// Transition
+$transition-fast: 0.1s;
+$transition-normal: 0.15s;
+$transition-slow: 0.3s;
+
+// Hover
+$c-row-hover: #f8fafc;
+
+// Breakpoints
+$bp-mobile: 900px;
